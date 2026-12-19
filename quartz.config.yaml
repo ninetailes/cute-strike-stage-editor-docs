@@ -124,11 +124,20 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options:
+      title: ドキュメント一覧
+      folderDefaultState: collapsed
+      useSavedState: false
+      sort:
+        - by: folder
+          direction: desc
+        - by: title
+          direction: asc
     layout:
       position: left
       priority: 50
   - source: "@quartz-community/graph"
-    enabled: true
+    enabled: false
     layout:
       position: right
       priority: 10
@@ -172,7 +181,7 @@ plugins:
       priority: 30
       group: toolbar
   - source: "@quartz-community/reader-mode"
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 35
