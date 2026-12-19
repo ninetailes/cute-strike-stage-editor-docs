@@ -1,3 +1,73 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// 左サイドバー最上部（およびモバイルヘッダー）のブランド帯
+.page-title {
+  margin: 0;
+  width: 100%;
+
+  a {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.75rem 0.9rem;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #284b63 0%, #3a6b88 100%);
+    color: #ffffff;
+    font-size: 1.02rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0.01em;
+    box-shadow: 0 3px 10px rgba(40, 75, 99, 0.22);
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+
+    &::before {
+      content: "";
+      flex: 0 0 40px;
+      width: 40px;
+      height: 40px;
+      border-radius: 9px;
+      background-image: url("./static/icon.png");
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    &:hover {
+      color: #ffffff;
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+      box-shadow: 0 5px 14px rgba(40, 75, 99, 0.3);
+    }
+  }
+}
+
+:root[saved-theme="dark"] .page-title a {
+  background: linear-gradient(135deg, #233c4e 0%, #31566f 100%);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.38);
+
+  &:hover {
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.5);
+  }
+}
+
+@media all and ($mobile) {
+  .page-title {
+    width: auto;
+
+    a {
+      padding: 0.45rem 0.7rem;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+      border-radius: 8px;
+
+      &::before {
+        flex: 0 0 28px;
+        width: 28px;
+        height: 28px;
+        border-radius: 6px;
+      }
+    }
+  }
+}

@@ -3,21 +3,22 @@ title: CuteStrike Stage Editor Documents
 ---
 
 CuteStrike のステージエディターに関する公式ドキュメント・実践レッスン集です。
+はじめての方は、上から順番に読み進めるのがおすすめです。
 
-## ガイド一覧
+## 読む順番ガイド
 
-- [黒曜宮のステージ制作レッスン　全10面](stage-edit-lessons.md)
-- [はじめてのステージ・クエスト制作ガイド（基本編）](stage-edit-guide.md)
-- [ステージ・クエスト制作ガイド（応用編・アドバンスド）](stage-edit-advanced.md)
+1. **[はじめてのステージ・クエスト制作ガイド（基本編）](stage-edit-guide.md)**  
+   まずは 1 面作って試遊 → 基本操作・`F1〜F4`・ブロック・ルート・投稿まで
+2. **[黒曜宮のステージ制作レッスン　全10面](stage-edit-lessons.md)**  
+   第1面〜第10面を実際に作りながらギミックとイベントを学ぶ実践コース（各面の目次つき）
+3. **[ステージ・クエスト制作ガイド（応用編・アドバンスド）](stage-edit-advanced.md)**  
+   共通ギミック設定・`F5 イベント`・地雷／ルール・`HP / TTK`・バランス設計ノウハウ
 
-## 実践レッスン（第2面〜）
+## リファレンス・用語集
 
-- [02 WARP CROSSING　ワープで壁を越える](lessons/02.md)
-- [03 ONE KEY　鍵番を倒して門を開く](lessons/03.md)
-- [04 TWO KEYS　左右の鍵番を順に倒す](lessons/04.md)
-- [05 TRIANGLE PINCH　三角の中でカンカン！](lessons/05.md)
-- [06 REVIVAL　倒した護衛を蘇生する](lessons/06.md)
-- [07 ALTERNATING FIRE　左右交互に噴火を予告する](lessons/07.md)
-- [08 LASER LOCK　守りを割ってレーザーで倒す](lessons/08.md)
-- [09 CANNON LOOP　4つの砲台をつなぐ](lessons/09.md)
-- [10 THE FINAL GATE　反射で入り、貫通で抜ける](lessons/10.md)
+クエスト作成時にギミックやアイコンの仕様を確認したいときに参照してください。
+
+- **[アイコンの一覧](specs/ui-icons.md)** — エディターやバトル画面に表示されるアイコン一覧
+- **[ギミックの一覧](specs/gimmicks.md)** — ステージに置けるギミックの全体像
+- **[仕様・リファレンス一覧](specs/index.md)** — ステージの仕掛け・床・外壁・装置・拾う物・敵能力・状態異常・クエストルール
+- **[ゲーム用語集](glossary/index.md)** — 画面の英語表記 ↔ 日本語対応表と主要概念（`TTK`・`GimmickSettings`・`HP_LINK` など）
